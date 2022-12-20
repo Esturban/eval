@@ -1,11 +1,10 @@
 ---
 title: "Introduction to Web Optimization"
-date: 2018-09-12T14:51:12+06:00
-author: John Doe
-image: images/blog/blog-post-3.jpg
+date: 2022-09-12T14:51:12+06:00
 summary: A full-service information suite for companies of all shapes and sizes to enable data-driven insights and goal setting. 
 description: Data strategy designed to help your business see value being left on the table
 author: EV Advisory
+draft: false
 authorimage: ../assets/images/global/author.webp
 categories: ["insights","resources"]
 tags: ["insights","resources"]
