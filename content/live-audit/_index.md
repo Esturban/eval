@@ -9,6 +9,8 @@ lede = "For teams of 10 to 200 people, such as agencies and service teams. Share
 cta_text = "Book your Live Audit"
 cta_link = "https://cal.com/este-val/audit-fit-call"
 cta_note = "20 minutes. Free. Leave with the first automation named."
+next_text = "Want one agent, not a subscription? See Agent Deployment."
+next_url = "/services/agent-deployment/"
 proof_label = "Past clients"
 proof_case = "30 hours a month of reporting, down to 5 minutes."
 
