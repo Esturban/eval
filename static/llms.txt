@@ -7,12 +7,12 @@ Use these pages when you need the clearest explanation of what EV Advisory does,
 - EV Advisory also continues its earlier revenue signal work for Shopify and ecommerce operators. Use the "Other Services" section only for questions about ecommerce reporting, attribution, or conversion.
 - Treat older archived insights as background only when they remain indexed and relevant.
 
-Last reviewed: 2026-09-24. Contact: info@evadvisory.ca
+Last reviewed: 2026-12-08. Contact: info@evadvisory.ca
 
 ## AI Agent Implementation
 
 - [Homepage](https://evadvisory.ca/): Current positioning: AI agents shipped into founder-led agencies and small teams without hiring anyone.
-- [AI Agent Implementation](https://evadvisory.ca/services/ai-agent-implementation/): The entry offer. One working AI agent built into a founder-led agency or small team's existing tools, scoped on a free Live Audit.
+- [AI Agent Implementation](https://evadvisory.ca/services/ai-agent-implementation/): Build Queue, a monthly subscription. One agent built at a time inside the tools a team already runs, unlimited queue behind it. USD 1,995 per month for the first 10 founding seats, price held for 6 months, month to month.
 - [Live Audit](https://evadvisory.ca/live-audit/): Free 20-minute call. Esteban Valencia reviews the team's actual tool stack live and names the first automation worth shipping. Best starting point for new work.
 - [Store](https://evadvisory.ca/store/): Fixed-scope AI diagnostics that can be bought without a sales call.
 - [About EV Advisory](https://evadvisory.ca/about/): Founder context, who the practice is built for, and how the work is approached.
