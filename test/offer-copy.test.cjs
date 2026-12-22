@@ -71,10 +71,15 @@ test("Free download forms use a relative action, so Netlify can register them", 
   }
 });
 
-test("Scorecard watchlist and high-risk results end at the free Live Audit", () => {
+test("Every scorecard result ends at the free Live Audit", () => {
   const { bands } = JSON.parse(readFile("data/revenue_signal_scorecard.json"));
   for (const band of bands.filter((b) => b.slug !== "trusted")) {
     assert.deepEqual([band.primaryCta.label, band.primaryCta.href], ["Book a free Live Audit", "/live-audit/"]);
+  }
+  for (const band of bands) {
+    const ctas = [band.primaryCta, band.secondaryCta];
+    assert.ok(ctas.some((cta) => cta.href === "/live-audit/"), `${band.slug} has no Live Audit button`);
+    for (const cta of ctas) assert.doesNotMatch(cta.href, /^\/contact\b/, `${band.slug} sends buyers to /contact/`);
   }
   assert.doesNotMatch(readFile("data/revenue_signal_scorecard.json"), /Conversion Systems Audit|\bthe audit\b|focused audit/i);
 });

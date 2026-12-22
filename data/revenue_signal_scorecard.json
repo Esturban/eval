@@ -289,9 +289,9 @@
         "href": "/insights/"
       },
       "secondaryCta": {
-        "label": "Talk through the next bottleneck",
+        "label": "Book a free Live Audit",
         "kind": "contact",
-        "href": "/contact/"
+        "href": "/live-audit/"
       },
       "leadCapture": {
         "eyebrow": "Optional follow-up",
