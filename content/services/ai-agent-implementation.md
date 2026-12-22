@@ -87,11 +87,10 @@ Every seat starts with a free 20-minute [Live Audit](/live-audit/), where we pic
 {{< client-logos >}}
 
 <section class="proof-strip not-prose" aria-labelledby="running-today">
-<h2 id="running-today">Running today</h2>
+<h2 id="running-today">Past work</h2>
 <ul>
 <li><svg class="proof-check" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Reporting work for a past client: 30 hours a month down to 5 minutes.</span></li>
-<li><svg class="proof-check" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>A project intake agent for a client: tested on real requests before handover.</span></li>
-<li><svg class="proof-check" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Three desk agents live for a client since September 2026, each tested with a real request.</span></li>
+<li><svg class="proof-check" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Three desk agents: each was sent a real request in September 2026, and each answered.</span></li>
 <li><svg class="proof-check" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Our own prospect research agent: runs our pipeline daily, and a person approves before any outreach.</span></li>
 </ul>
 </section>
