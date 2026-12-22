@@ -116,6 +116,19 @@ Every seat starts with a free 20-minute [Live Audit](/live-audit/), where we pic
 | Handoff walkthrough | A recorded session with your process owner. |
 | After measure | The baseline measure again, once the agent is in daily use. |
 
+### What a test log looks like
+
+**Sample, made-up data.** An invented agent that drafts weekly client updates. Four of its 24 test examples:
+
+| Past example | What the agent did | Your reviewer |
+|---|---|---|
+| Two tasks closed, on track | Drafted the update with the right facts | Approved, no change |
+| Launch moved by a week | Used the old launch date | Corrected. It now reads the date from the project tool |
+| Same example, run again | Used the new date | Approved |
+| Client asks for a refund | Stopped and passed it to a person | Approved. Money questions always go to a person |
+
+Result in this sample: 21 of 24 approved as drafted, 3 corrected and run again before go-live.
+
 <details class="offer-more">
 <summary>What we need from you</summary>
 

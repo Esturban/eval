@@ -13,7 +13,7 @@ build:
 
 Five checkmarks that stay green when the AI behind them is broken, and how to tell what each one really proves. Enter your email and the PDF opens right away.
 
-<form name="five-checks-that-lie" method="POST" data-netlify="true" action="/get/five-checks-that-lie-thanks/">
+<form class="seat-form not-prose" name="five-checks-that-lie" method="POST" netlify data-netlify="true" action="../five-checks-that-lie-thanks/">
   <input type="hidden" name="form-name" value="five-checks-that-lie" />
   <p>
     <label for="email">Email</label><br />

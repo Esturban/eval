@@ -102,7 +102,7 @@
           {
             "eyebrow": "Immediate read",
             "title": "Conversion Tracking: How Your Site Could Benefit From a Data-Driven Approach",
-            "description": "Use this to frame the attribution problem in terms of instrumentation and measurement before you book the audit.",
+            "description": "Use this to frame the attribution problem in terms of instrumentation and measurement before your Live Audit.",
             "href": "/insights/conversion-tracking/"
           }
         ]
@@ -151,7 +151,7 @@
           {
             "eyebrow": "Immediate read",
             "title": "Touchpoints: How to Optimize Conversion to Help Your Sales",
-            "description": "Use this to frame the likely leak points before the audit maps where the funnel is actually failing.",
+            "description": "Use this to frame the likely leak points before you look at where the funnel is actually failing.",
             "href": "/insights/touchpoints-to-improve-conversion/"
           }
         ]
@@ -200,7 +200,7 @@
           {
             "eyebrow": "Immediate read",
             "title": "Data in Business: Creating a Successful Business Strategy",
-            "description": "Reset how your reporting stack should support weekly decisions once the audit isolates what is broken.",
+            "description": "Reset how your reporting stack should support weekly decisions once you know what is broken.",
             "href": "/insights/data-in-business-create-a-successful-business-strategy/"
           }
         ]
@@ -311,9 +311,9 @@
       "max": 15,
       "summary": "You still have enough reporting and attribution friction to slow decisions. This is usually the stage where teams know something is off, but cannot yet isolate the few changes that would restore confidence fastest.",
       "primaryCta": {
-        "label": "Request a deeper diagnosis",
+        "label": "Book a free Live Audit",
         "kind": "contact",
-        "href": "/contact/"
+        "href": "/live-audit/"
       },
       "secondaryCta": {
         "label": "Review the recommended resource",
@@ -337,11 +337,11 @@
       "label": "High risk",
       "min": 16,
       "max": 24,
-      "summary": "Your team is likely making growth decisions on top of noisy signal. The fastest path is usually a focused audit that maps what is broken across tracking, attribution, site friction, and reporting operations.",
+      "summary": "Your team is likely making growth decisions on top of noisy signal. The fastest next step is a free Live Audit: a 20-minute call on your real tools that names the first thing to fix.",
       "primaryCta": {
-        "label": "Book the Conversion Systems Audit",
+        "label": "Book a free Live Audit",
         "kind": "contact",
-        "href": "/contact/"
+        "href": "/live-audit/"
       },
       "secondaryCta": {
         "label": "See a relevant proof asset",
@@ -351,12 +351,12 @@
       },
       "leadCapture": {
         "eyebrow": "High priority",
-        "title": "Send the audit brief to EV Advisory",
-        "description": "Share a work email and company name so the audit follow-up carries your score, band, and likely bottleneck into the intake."
+        "title": "Send your result to EV Advisory",
+        "description": "Share a work email and company name so the follow-up starts from your score, band, and likely bottleneck."
       },
       "successState": {
-        "title": "Audit follow-up request received",
-        "description": "The result context is captured so EV Advisory can pick up the audit conversation with the right operating picture already in hand."
+        "title": "Follow-up request received",
+        "description": "The result context is captured so EV Advisory can follow up with the right operating picture already in hand."
       },
       "showWhatsapp": true
     }

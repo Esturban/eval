@@ -32,3 +32,55 @@ test("Agent Deployment page exists, carries no price, and is linked from Service
   assert.match(read("content/live-audit/_index.md"), /next_url = "\/services\/agent-deployment\/"/);
   assert.match(read("layouts/live-audit/list.html"), /\.Params\.next_url/);
 });
+
+const readFile = (f) => fs.readFileSync(path.join(root, f), "utf8");
+const storeRows = (kind) =>
+  readFile("data/store.toml")
+    .split(/^(?=\[\[)/m)
+    .filter((block) => block.startsWith(`[[${kind}]]`))
+    .map((block) => Object.fromEntries([...block.matchAll(/^(\w+) = "?(.*?)"?$/gm)].map((m) => [m[1], m[2]])));
+
+test("Every visible store button leads to a working next step", () => {
+  const visible = storeRows("product").filter((p) => p.hidden !== "true");
+  assert.ok(visible.length >= 8);
+  for (const p of visible) {
+    for (const url of [p.url, ...(p.button2 ? [p.url2] : [])]) {
+      assert.match(url, /^https:\/\//, `${p.slug} has a dead button`);
+    }
+    assert.notEqual(p.status, "not built", `${p.slug} is not built but visible`);
+    assert.doesNotMatch(`${p.eyebrow} ${p.button} ${p.button2}`, /\bbuy\b/i, `${p.slug} says buy with no checkout`);
+  }
+  assert.doesNotMatch(readFile("data/store.toml"), /buy\.stripe\.com\/test/);
+});
+
+test("No visible store question recommends a hidden product", () => {
+  const hidden = storeRows("product").filter((p) => p.hidden === "true").map((p) => p.name);
+  assert.ok(hidden.length > 0);
+  for (const q of storeRows("question").filter((row) => row.hidden !== "true")) {
+    for (const name of hidden) {
+      assert.ok(!`${q.start_here} ${q.then}`.includes(name), `"${q.question}" recommends hidden ${name}`);
+    }
+  }
+});
+
+test("Free download forms use a relative action, so Netlify can register them", () => {
+  for (const name of ["ai-workflow-readiness-scorecard", "five-checks-that-lie", "narrow-agent-fit-checklist"]) {
+    const page = readFile(`content/get/${name}/index.md`);
+    assert.match(page, new RegExp(`<form class="seat-form not-prose" name="${name}" method="POST" netlify data-netlify="true" action="\\.\\./${name}-thanks/">`));
+    assert.ok(fs.existsSync(path.join(root, `content/get/${name}-thanks/index.md`)));
+  }
+});
+
+test("Scorecard watchlist and high-risk results end at the free Live Audit", () => {
+  const { bands } = JSON.parse(readFile("data/revenue_signal_scorecard.json"));
+  for (const band of bands.filter((b) => b.slug !== "trusted")) {
+    assert.deepEqual([band.primaryCta.label, band.primaryCta.href], ["Book a free Live Audit", "/live-audit/"]);
+  }
+  assert.doesNotMatch(readFile("data/revenue_signal_scorecard.json"), /Conversion Systems Audit|\bthe audit\b|focused audit/i);
+});
+
+test("The two lead paid offers each show a sample labelled as made-up data", () => {
+  for (const file of ["layouts/store/list.html", "content/services/ai-agent-implementation.md"]) {
+    assert.equal(readFile(file).match(/Sample, made-up data/g)?.length, 1, file);
+  }
+});
