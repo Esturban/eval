@@ -4,14 +4,14 @@
   "description": "Trusted Shopify and ecommerce diagnostics for operators who need cleaner revenue decisions",
   "main": "index.js",
   "devDependencies": {
-    "@tailwindcss/cli": "^4.3.2",
-    "@tailwindcss/postcss": "^4.3.3",
+    "@tailwindcss/cli": "^4.3.5",
+    "@tailwindcss/postcss": "^4.3.5",
     "@tailwindcss/typography": "^0.5.20",
-    "alpinejs": "^3.17.5",
-    "concurrently": "^10.0.6",
-    "postcss": "^8.5.32",
+    "alpinejs": "^3.17.6",
+    "concurrently": "^10.1.0",
+    "postcss": "^8.5.35",
     "postcss-cli": "^12.0.0",
-    "tailwindcss": "^4.3.3",
+    "tailwindcss": "^4.3.5",
     "test": "^3.3.0"
   },
   "scripts": {
