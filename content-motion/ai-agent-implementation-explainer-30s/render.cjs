@@ -4,11 +4,10 @@
 const path = require("path");
 const fs = require("fs");
 const { execFileSync } = require("child_process");
-const { chromium } = require("/Users/EVA/Desktop/eva/03_development/_dev/web/shop-benchmark/node_modules/playwright");
+const { chromium } = require("playwright");
 
 const DIR = __dirname;
 const OUT = path.join(DIR, "stills");
-const SHELL = "/Users/EVA/Library/Caches/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-mac-arm64/chrome-headless-shell";
 const BG = "#F7F4EE";
 const BEAT_COUNT = 8;
 /* Regions that must be pure background: outside the 10 percent safe zone, plus the y >= 1084 platform band. */
@@ -28,7 +27,7 @@ function nonBgPixels(file, geom) {
 
 (async () => {
   fs.mkdirSync(OUT, { recursive: true });
-  const browser = await chromium.launch({ executablePath: SHELL });
+  const browser = await chromium.launch();
   const page = await browser.newPage({ viewport: { width: 1080, height: 1350 }, deviceScaleFactor: 1 });
   const lines = []; let failCount = 0;
   const log = s => { lines.push(s); console.log(s); };

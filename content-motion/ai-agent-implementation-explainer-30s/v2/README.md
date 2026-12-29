@@ -5,10 +5,11 @@ Silent 31.7 s motion render of the 8 approved stills (../stills, ../index.html),
 ## Re-render
 
 ```
+(cd content-motion/ai-agent-implementation-explainer-30s && npm ci && npx playwright install chromium-headless-shell)
 node content-motion/ai-agent-implementation-explainer-30s/v2/render-video.cjs
 ```
 
-Writes explainer-4x5.mp4 (1080x1350), explainer-9x16.mp4 (1080x1920), frames/ (one settled frame per beat taken from each MP4, plus the contact sheets) and check-output.txt. Exits non-zero if any check fails. Needs ffmpeg, ImageMagick and the Playwright headless shell named in render-video.cjs.
+Writes explainer-4x5.mp4 (1080x1350), explainer-9x16.mp4 (1080x1920), frames/ (one settled frame per beat taken from each MP4, plus the contact sheets) and check-output.txt. Exits non-zero if any check fails. Needs ffmpeg, ImageMagick and the Playwright headless shell. The first command installs the pinned Playwright and that shell; run it once.
 
 ## How it works
 

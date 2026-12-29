@@ -5,10 +5,11 @@ Silent 40.0 s render of the six interactions in beats.md. One work item moves th
 ## Re-render
 
 ```
+(cd content-motion/ai-agent-implementation-explainer-30s && npm ci && npx playwright install chromium-headless-shell)
 node content-motion/ai-agent-implementation-explainer-30s/v3/render-video.cjs
 ```
 
-Writes explainer-4x5.mp4 (1080x1350), explainer-9x16.mp4 (1080x1920), frames/ (one settled frame per beat per format, taken from each MP4, plus contact sheets) and check-output.txt. Exits non-zero if any check fails. `only=4x5` renders one format. `preview=120,300 out=DIR` writes PNG stills and runs the layout check without encoding. Needs ffmpeg, ImageMagick and the Playwright headless shell named in render-video.cjs.
+Writes explainer-4x5.mp4 (1080x1350), explainer-9x16.mp4 (1080x1920), frames/ (one settled frame per beat per format, taken from each MP4, plus contact sheets) and check-output.txt. Exits non-zero if any check fails. `only=4x5` renders one format. `preview=120,300 out=DIR` writes PNG stills and runs the layout check without encoding. Needs ffmpeg, ImageMagick and the Playwright headless shell. The first command installs the pinned Playwright and that shell; run it once.
 
 ## How it works
 

@@ -12,13 +12,12 @@ const fs = require("fs");
 const os = require("os");
 const { once } = require("events");
 const { spawn, execFileSync, spawnSync } = require("child_process");
-const { chromium } = require("/Users/EVA/Desktop/eva/03_development/_dev/web/shop-benchmark/node_modules/playwright");
+const { chromium } = require("playwright");
 
 const DIR = __dirname;
 const SCENE = path.join(DIR, "..", "index.html");
 const STILLS = path.join(DIR, "..", "stills");
 const FRAMES = path.join(DIR, "frames");
-const SHELL = "/Users/EVA/Library/Caches/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-mac-arm64/chrome-headless-shell";
 const FONT = "/Users/EVA/Library/Fonts/InstrumentSans-1.ttf";
 const SHEET_BG = "#d6d1c7";
 const MIN_HOLD_FRAMES = 45; /* 1.5 s at 30 fps */
@@ -118,7 +117,7 @@ function probe(mp4) {
   const fmts = Object.values(FORMATS).filter(f => !only || f.name === only);
   fs.mkdirSync(FRAMES, { recursive: true });
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "cmo8460-"));
-  const browser = await chromium.launch({ executablePath: SHELL });
+  const browser = await chromium.launch();
   for (const fmt of fmts) {
     const { out, contact } = await renderFormat(browser, fmt, tmp);
     probe(out);
