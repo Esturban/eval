@@ -1,0 +1,8 @@
+{
+  "name": "ai-agent-implementation-explainer-30s",
+  "private": true,
+  "description": "Render harness for the 30 s motion explainer. Not part of the Hugo build.",
+  "dependencies": {
+    "playwright": "1.64.0"
+  }
+}

@@ -87,11 +87,10 @@ Every seat starts with a free 20-minute [Live Audit](/live-audit/), where we pic
 {{< client-logos >}}
 
 <section class="proof-strip not-prose" aria-labelledby="running-today">
-<h2 id="running-today">Running today</h2>
+<h2 id="running-today">Past work</h2>
 <ul>
 <li><svg class="proof-check" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Reporting work for a past client: 30 hours a month down to 5 minutes.</span></li>
-<li><svg class="proof-check" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>A project intake agent for a client: tested on real requests before handover.</span></li>
-<li><svg class="proof-check" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Three desk agents live for a client since September 2026, each tested with a real request.</span></li>
+<li><svg class="proof-check" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Three desk agents: each was sent a real request in September 2026, and each answered.</span></li>
 <li><svg class="proof-check" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Our own prospect research agent: runs our pipeline daily, and a person approves before any outreach.</span></li>
 </ul>
 </section>
@@ -115,6 +114,19 @@ Every seat starts with a free 20-minute [Live Audit](/live-audit/), where we pic
 | Access and credentials list | Every account, key and permission, so you can revoke or move anything without calling us. |
 | Handoff walkthrough | A recorded session with your process owner. |
 | After measure | The baseline measure again, once the agent is in daily use. |
+
+### What a test log looks like
+
+**Sample, made-up data.** An invented agent that drafts weekly client updates. Four of its 24 test examples:
+
+| Past example | What the agent did | Your reviewer |
+|---|---|---|
+| Two tasks closed, on track | Drafted the update with the right facts | Approved, no change |
+| Launch moved by a week | Used the old launch date | Corrected. It now reads the date from the project tool |
+| Same example, run again | Used the new date | Approved |
+| Client asks for a refund | Stopped and passed it to a person | Approved. Money questions always go to a person |
+
+Result in this sample: 21 of 24 approved as drafted, 3 corrected and run again before go-live.
 
 <details class="offer-more">
 <summary>What we need from you</summary>

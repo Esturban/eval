@@ -3,6 +3,7 @@
 # reads this file and hard-codes no product name, price or URL.
 # See thinking/wiki/domains/business/offers/store/blueprint.md for the
 # full product ladder this file is built from.
+# hidden = true keeps a product or question off the page until it can be bought.
 
 [[product]]
 slug = "narrow-agent-fit-checklist"
@@ -29,8 +30,8 @@ refund = ""
 price = "Free"
 price_note = ""
 button = "Get it free"
-url = "#"
-status = "not built"
+url = "https://evadvisory.ca/get/ai-workflow-readiness-scorecard/"
+status = "live"
 
 [[product]]
 slug = "five-checks-that-lie"
@@ -59,6 +60,7 @@ price_note = ""
 button = "Get it free"
 url = "#"
 status = "not built"
+hidden = true
 
 [[product]]
 slug = "diy-ai-workflow-audit-kit"
@@ -71,39 +73,43 @@ refund = ""
 price = "USD 29"
 price_note = "credited toward the AI Workflow Audit (USD 497) if you upgrade"
 button = "Buy"
+# Hidden until the owner approves a live payment link. Then set url, and remove
+# hidden here and on the question row that recommends this kit.
 url = "#"
-status = "not built"
+status = "built, live payment link pending"
+hidden = true
 
 [[product]]
 slug = "ai-workflow-audit"
 section = "done"
 name = "AI Workflow Audit"
-eyebrow = "Buy now"
-outcome = "In 48 hours: top three AI opportunities ranked by return, plus one thing to stop doing."
-delivery = "Pay, book your call. One-page report, 30-minute readout."
+eyebrow = "Fixed price"
+outcome = "In 48 hours: your top three AI opportunities ranked by AI Readiness Score, with an ROI projection, plus one thing to stop doing."
+delivery = "Short call to start. One-page report, 30-minute readout."
 refund = "Full refund if the report doesn't name a single thing you can act on."
 price = "USD 497"
 price_note = "covers 3 of your workflows"
-button = "Buy Standard, USD 497"
-url = "#"
+button = "Request Standard, USD 497"
+url = "https://cal.com/este-val/audit-fit-call"
 ticket = "not yet ticketed, blueprint launch rank 4"
 status = "method exists, checkout not built"
-button2 = "Buy Deep Scan, USD 897"
-url2 = "#"
+button2 = "Request Deep Scan, USD 897"
+url2 = "https://cal.com/este-val/audit-fit-call"
 price_note2 = "covers 5 workflows, plus a scan for money leaks"
+sample = "#sample-audit"
 
 [[product]]
 slug = "competitor-review-objection-radar"
 section = "done"
 name = "Competitor Review Objection Radar"
-eyebrow = "Buy now"
+eyebrow = "Fixed price"
 outcome = "In 5 business days: objections rivals' customers raise about you in public reviews, ranked by revenue cost."
-delivery = "Pay, send competitors. Memo in 5 business days."
+delivery = "Short call, send competitors. Memo in 5 business days."
 refund = "Full refund if the memo doesn't name three objections you can act on this week."
 price = "USD 897"
 price_note = "fixed, plus USD 150 per extra competitor up to 10"
-button = "Buy"
-url = "#"
+button = "Request the memo"
+url = "https://cal.com/este-val/audit-fit-call"
 ticket = "not yet ticketed, blueprint launch rank 1"
 status = "asset exists, checkout not built"
 
@@ -152,20 +158,6 @@ url = "https://cal.com/este-val/audit-fit-call"
 ticket = "not yet ticketed"
 status = "asset exists"
 
-[[product]]
-slug = "job-hunting-is-marketing"
-section = "books"
-name = "Job Hunting Is Marketing"
-eyebrow = "Ebook"
-outcome = "Run your job search like a campaign. Narrative, page, funnel, and what to do with every no."
-delivery = "PDF plus EPUB. Download link on receipt."
-refund = ""
-price = "USD 9"
-price_note = ""
-button = "Buy"
-url = "#"
-status = "in progress"
-
 [[question]]
 question = "Not sure AI fits your process?"
 start_here = "Narrow Agent Fit Checklist, free"
@@ -175,6 +167,7 @@ then = "Fit call to scope it"
 question = "Is AI paying off, or just costing money?"
 start_here = "DIY AI Workflow Audit Kit, USD 29"
 then = "AI Workflow Audit, USD 497 or 897"
+hidden = true
 
 [[question]]
 question = "Why do we keep losing deals to the same rivals?"

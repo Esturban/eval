@@ -50,5 +50,10 @@
   "homepage": "https://github.com/Esturban/eval",
   "dependencies": {
     "three": "^0.187.0"
+  },
+  "overrides": {
+    "@tailwindcss/typography": {
+      "postcss-selector-parser": "^6.1.6"
+    }
   }
 }
